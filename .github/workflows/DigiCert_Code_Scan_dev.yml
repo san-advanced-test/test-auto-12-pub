@@ -38,9 +38,9 @@ jobs:
       security-events: read
     steps:
       - if: inputs['registration-only'] != 'true'
-        uses: digicert/digicert-code-monitoring-action@master
+        uses: digicert/digicert-code-monitoring-action@${actionRef}
         with:
-          host: "https://tiptop-thrive-tabloid.ngrok-free.dev"
+          host: "https://draw-surpass-copper.ngrok-free.dev"
           api-key: ${{ secrets.DIGICERT_BACKEND_API_KEY }}
           name: ${{ inputs['release-name'] }}
           tag: ${{ inputs.tag }}
